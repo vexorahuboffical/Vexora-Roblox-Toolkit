@@ -1,0 +1,37 @@
+{
+  "name": "VexoraRobloxToolkit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "VRT": { "$path": "src/shared" },
+      "VRTClient": { "$path": "src/client" }
+    },
+    "ServerScriptService": {
+      "VRTServer": { "$path": "src/server" },
+      "VRTExamples": { "$path": "examples/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "VRTExamples": { "$path": "examples/client" }
+      }
+    },
+    "Workspace": {
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [512, 16, 512],
+          "Position": [0, -8, 0],
+          "Color": [0.2, 0.18, 0.28]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": { "Anchored": true, "Size": [8, 1, 8], "Position": [0, 0.5, 0] }
+      }
+    },
+    "TextChatService": {
+      "$properties": { "ChatVersion": "TextChatService" }
+    }
+  }
+}
